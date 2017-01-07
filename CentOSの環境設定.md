@@ -7,4 +7,4 @@ http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html
 
 ## CentOS
 https://www.centos.org/download/  
-ここのDVDから、近いミラーからDL(今回は7の64bit前提)  
+ここのDVDを選択して、近いミラーからDL(今回は7の64bit前提)  
