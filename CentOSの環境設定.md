@@ -8,3 +8,9 @@ http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html
 ## CentOS
 https://www.centos.org/download/  
 ここのDVDを選択して、近いミラーからDL(今回は7の64bit前提)  
+
+## 仮想環境作成
+バーチャルボックスの基本的な使い方はググるとして  
+DLしたisoから新規でインストールする  
+
+1. 
